@@ -3,7 +3,7 @@
 Para o Claude Code ou o Codex, aberto numa pasta vazia:
 
 ```
-Quero aplicar o método IA no lugar certo no meu trabalho. Use o kit https://github.com/inematds/a-verdade-ia-first (leia o README e a pasta kit).
+Quero aplicar o método IA no lugar certo no meu trabalho. Use o kit https://github.com/linnoff88-dev/arckhe-a-verdade-ia-first (leia o README e a pasta kit).
 1. Pergunte qual processo eu quero melhorar e liste os passos comigo, um por um.
 2. Para cada passo, pergunte: a entrada chega organizada ou solta? Dá para escrever a regra? Errar custa caro?
 3. Antes de baixar o kit numa pasta minha, me peça licença. Depois grave as respostas em processo.csv (colunas passo,entrada,regra,erro_caro; sem vírgula no nome do passo) e rode kit/mapa.py.

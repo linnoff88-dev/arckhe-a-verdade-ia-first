@@ -21,4 +21,4 @@ O AI First começa a ganhar força no **AL3 e no AL4**. O **AL5** representa a e
 - No AL5 precisa existir gatilho de chamar humano: regra escrita, teto e alarme.
 - Tarefa crítica (publicar, cliente, pagamento, servidor, e-mail) para no AL4.
 
-Para medir em que degrau está o seu trabalho: [nivel-ia](https://inematds.github.io/nivel-ia/guia/). Para medir quanta liberdade você deu à IA, com os critérios de subir e descer: [niveis-autonomia](https://inematds.github.io/niveis-autonomia/guia/).
+Para medir em que degrau está o seu trabalho: [nivel-ia](https://linnoff88-dev.github.io/arckhe-a-verdade-ia-first/guia/). Para medir quanta liberdade você deu à IA, com os critérios de subir e descer: [niveis-autonomia](https://linnoff88-dev.github.io/arckhe-a-verdade-ia-first/guia/).

@@ -1,6 +1,6 @@
 # La verdad sobre IA First
 
-[![La verdad sobre IA First](guia/assets/banner-es.jpg)](https://inematds.github.io/a-verdade-ia-first/guia/es/)
+[![La verdad sobre IA First](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-a-verdade-ia-first/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Un kit breve para quienes creen que «IA First» significa ponerlo todo en manos
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/a-verdade-ia-first/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-a-verdade-ia-first/guia/es/**
 
 ## Qué incluye el kit
 
@@ -40,7 +40,7 @@ Guía completa: **https://inematds.github.io/a-verdade-ia-first/guia/es/**
 Necesitas Python 3 (solo la biblioteca estándar) y git. En Windows, el comando suele ser `python` en lugar de `python3`.
 
 ```bash
-git clone https://github.com/inematds/a-verdade-ia-first
+git clone https://github.com/linnoff88-dev/arckhe-a-verdade-ia-first
 cd a-verdade-ia-first
 python3 kit/mapa.py kit/processo-exemplo.csv
 python3 -m unittest discover -s tests -v
