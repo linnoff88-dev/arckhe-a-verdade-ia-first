@@ -1,0 +1,8 @@
+passo,entrada,regra,erro_caro
+Receber o pedido do cliente por mensagem,livre,sim,nao
+Conferir se tem no estoque,fixa,sim,nao
+Calcular o total com o frete,fixa,sim,sim
+Responder uma reclamação,livre,nao,sim
+Sugerir um produto parecido quando faltar,livre,nao,nao
+Gerar a cobrança,fixa,sim,sim
+Resumir o dia para o dono,livre,nao,nao
